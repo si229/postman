@@ -1,0 +1,5 @@
+$kind: http-request
+name: "genVerifyParam"
+url: "{{HOST_URL}}/login/genVerifyParam"
+method: GET
+order: 4416658912273205

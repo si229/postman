@@ -1,0 +1,4 @@
+name: base
+values:
+  - key: HOST_URL
+    value: ''

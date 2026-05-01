@@ -1,0 +1,16 @@
+$kind: http-request
+name: verifySignature
+url: "{{HOST_URL}}/login/verifySignature"
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"address\":\"0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266\",\r
+
+    \    \"once\":\"123456\",\r
+
+    \    \"signature\":\"0x55f89fa48be962f602410d6426ef8496b41e5db180de096d6f3a1d843751729039df56696236ec6e92192d20dc559a1eaa3c92670bd9c64ec41bda8a3af3692f00\"\r
+
+    }"
+order: 1777637448884
